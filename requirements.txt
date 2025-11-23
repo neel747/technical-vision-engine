@@ -1,0 +1,9 @@
+torch
+transformers
+chromadb
+pillow
+scikit-learn
+nltk
+matplotlib
+ipykernel
+requests
